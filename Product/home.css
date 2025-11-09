@@ -1,0 +1,112 @@
+*{
+  font-family: "Libre Bodoni", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+}
+nav{
+    background-color: rgb(249, 90, 161);
+    padding: 10px;
+    text-align: center;
+}
+#one {
+    margin:0px;
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-image: url(pink.avif);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#box{
+    width: 40%;
+    height: 30px;
+    padding-left: 10px;
+    margin-left: 50px;
+    border-radius: 20px 20px 20px 20px;
+    border-color:darkgrey;
+}
+#box:focus{
+    outline: none;
+}
+#btn {
+    background-image: url(search--v3.png);
+    background-size:20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: none;
+    border-radius: 100%;
+    background-color: rgb(249, 90, 161);
+    height: 30px;
+    width: 30px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+hr{
+    margin-left: 10px;
+    margin-right: 100px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    color: rgb(249, 90, 161);
+    height: 2px;
+    border: none;
+    background-color: rgb(249, 90, 161);
+}
+#one h1,input{
+    display: inline;
+}
+h1,ul,li{
+    display: inline;
+}
+ul{
+    cursor: pointer;
+    padding-left: 10px;
+}
+li:hover{
+    color:rgb(249, 90, 161);
+}
+#box1{
+    background-image: url(Beauty.jpg);
+    height: 400px;
+    width: 900px;
+    margin-top: 30px;
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 15px 15px 15px 15px;
+    display: flex;
+    align-items: flex-start;
+    padding-top: 40px;
+    padding-left: 40px;
+}
+#big-b{
+    font-size: 200px;
+    font-weight: bold;
+    line-height: 0.9;
+    margin-right: 0;
+}
+#words{
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 1;
+}
+#box2{
+    background-image: url(product.jpg);
+    height: 380px;
+    width: 280px;
+    margin-top: 30px;
+    border-radius: 15px 15px 15px 15px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 30px;
+}
+#container{
+   display: flex; 
+   gap: 20px;                 
+   flex-wrap: wrap; 
+}
